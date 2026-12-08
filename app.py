@@ -6,7 +6,7 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return jsonify({
-        "message": "Welcome to Flask DevOps Project!"
+        "message": "Welcome to Python Flask Application: Flask DevOps Project!"
     })
 
 @app.route("/health")
